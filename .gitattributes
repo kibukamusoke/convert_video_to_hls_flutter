@@ -1,0 +1,7 @@
+# FFmpeg binaries - use Git LFS for large files
+assets/ffmpeg/** filter=lfs diff=lfs merge=lfs -text
+
+# Other binary files
+*.exe filter=lfs diff=lfs merge=lfs -text
+*.dylib filter=lfs diff=lfs merge=lfs -text
+*.so filter=lfs diff=lfs merge=lfs -text
